@@ -337,9 +337,13 @@ class TestServerlessClientIntegrationData:
         # arrange_2
         client = Client(self.auth_source, self.data_source)
         a = client.login(correct_login, correct_password)
-        client.logout(a)
-        with pytest.raises(OperationException):
+        with pytest.raises(OperationException) as error:
             Client.deposit(a, delta_correct_deposit)
+        assert error.value.response.code == exception_code
+        self.data_source.deposit.assert_called_once_with(
+            correct_login, session_id, delta_correct_deposit
+        )
+        client.logout(a)
         a = client.login(correct_login, correct_password)
 
         # act

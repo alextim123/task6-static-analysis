@@ -101,3 +101,22 @@ def test_ping():
         ping.assert_called_once_with(
             "example.test", count=2, timeout=2, privileged=False
         )
+
+
+# Эталонные строки из ru.hse.OperationResponse.toResultString() в исходном JAR.
+@pytest.mark.parametrize(
+    "value, wire",
+    [
+        (
+            1,
+            "0|2|rO0ABXNyAA5qYXZhLmxhbmcuTG9uZzuL5JDMjyPfAgABSgAFdmFsdWV4cgAQamF2YS5sYW5nLk51bWJlcoaslR0LlOCLAgAAeHAAAAAAAAAAAQ==",
+        ),
+        (
+            12.5,
+            "0|2|rO0ABXNyABBqYXZhLmxhbmcuRG91YmxlgLPCSilr+wQCAAFEAAV2YWx1ZXhyABBqYXZhLmxhbmcuTnVtYmVyhqyVHQuU4IsCAAB4cEApAAAAAAAA",
+        ),
+    ],
+)
+def test_java_number(value, wire):
+    assert Response(0, value).to_result_string() == wire
+    assert Response.from_string(wire).body == value

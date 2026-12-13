@@ -117,29 +117,29 @@ tests/ru/hse/client/TestServerlessClientIntegrationData.py:325: unused attribute
 tests/ru/hse/client/TestServerlessClientIntegrationData.py:329: unused attribute 'return_value' (60% confidence)
 tests/ru/hse/client/TestServerlessClientIntegrationData.py:330: unused attribute 'return_value' (60% confidence)
 tests/ru/hse/client/TestServerlessClientIntegrationData.py:333: unused attribute 'return_value' (60% confidence)
-tests/ru/hse/client/TestServerlessClientIntegrationData.py:362: unused attribute 'return_value' (60% confidence)
-tests/ru/hse/client/TestServerlessClientIntegrationData.py:365: unused attribute 'return_value' (60% confidence)
-tests/ru/hse/client/TestServerlessClientIntegrationData.py:398: unused attribute 'return_value' (60% confidence)
-tests/ru/hse/client/TestServerlessClientIntegrationData.py:401: unused attribute 'return_value' (60% confidence)
-tests/ru/hse/client/TestServerlessClientIntegrationData.py:404: unused attribute 'return_value' (60% confidence)
-tests/ru/hse/client/TestServerlessClientIntegrationData.py:430: unused attribute 'return_value' (60% confidence)
-tests/ru/hse/client/TestServerlessClientIntegrationData.py:433: unused attribute 'return_value' (60% confidence)
-tests/ru/hse/client/TestServerlessClientIntegrationData.py:436: unused attribute 'return_value' (60% confidence)
-tests/ru/hse/client/TestServerlessClientIntegrationData.py:439: unused attribute 'return_value' (60% confidence)
-tests/ru/hse/client/TestServerlessClientIntegrationData.py:465: unused attribute 'return_value' (60% confidence)
-tests/ru/hse/client/TestServerlessClientIntegrationData.py:468: unused attribute 'return_value' (60% confidence)
-tests/ru/hse/client/TestServerlessClientIntegrationData.py:471: unused attribute 'return_value' (60% confidence)
-tests/ru/hse/client/TestServerlessClientIntegrationData.py:504: unused attribute 'return_value' (60% confidence)
-tests/ru/hse/client/TestServerlessClientIntegrationData.py:507: unused attribute 'return_value' (60% confidence)
-tests/ru/hse/client/TestServerlessClientIntegrationData.py:510: unused attribute 'return_value' (60% confidence)
-tests/ru/hse/client/TestServerlessClientIntegrationData.py:513: unused attribute 'return_value' (60% confidence)
-tests/ru/hse/client/TestServerlessClientIntegrationData.py:516: unused attribute 'return_value' (60% confidence)
-tests/ru/hse/client/TestServerlessClientIntegrationData.py:552: unused attribute 'return_value' (60% confidence)
-tests/ru/hse/client/TestServerlessClientIntegrationData.py:555: unused attribute 'return_value' (60% confidence)
-tests/ru/hse/client/TestServerlessClientIntegrationData.py:593: unused attribute 'side_effect' (60% confidence)
-tests/ru/hse/client/TestServerlessClientIntegrationData.py:597: unused attribute 'return_value' (60% confidence)
-tests/ru/hse/client/TestServerlessClientIntegrationData.py:600: unused attribute 'return_value' (60% confidence)
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:366: unused attribute 'return_value' (60% confidence)
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:369: unused attribute 'return_value' (60% confidence)
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:402: unused attribute 'return_value' (60% confidence)
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:405: unused attribute 'return_value' (60% confidence)
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:408: unused attribute 'return_value' (60% confidence)
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:434: unused attribute 'return_value' (60% confidence)
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:437: unused attribute 'return_value' (60% confidence)
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:440: unused attribute 'return_value' (60% confidence)
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:443: unused attribute 'return_value' (60% confidence)
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:469: unused attribute 'return_value' (60% confidence)
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:472: unused attribute 'return_value' (60% confidence)
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:475: unused attribute 'return_value' (60% confidence)
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:508: unused attribute 'return_value' (60% confidence)
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:511: unused attribute 'return_value' (60% confidence)
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:514: unused attribute 'return_value' (60% confidence)
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:517: unused attribute 'return_value' (60% confidence)
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:520: unused attribute 'return_value' (60% confidence)
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:556: unused attribute 'return_value' (60% confidence)
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:559: unused attribute 'return_value' (60% confidence)
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:597: unused attribute 'side_effect' (60% confidence)
 tests/ru/hse/client/TestServerlessClientIntegrationData.py:601: unused attribute 'return_value' (60% confidence)
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:604: unused attribute 'return_value' (60% confidence)
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:605: unused attribute 'return_value' (60% confidence)
 
 exit 3
 ````
@@ -152,7 +152,7 @@ exit 3
 [main]	INFO	cli include tests: None
 [main]	INFO	cli exclude tests: None
 [main]	INFO	running on Python 3.13.2
-Run started:2026-12-13 14:35:30.310623+00:00
+Run started:2026-12-13 14:37:17.721673+00:00
 
 Test results:
 >> Issue: [B101:assert_used] Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
@@ -373,6 +373,25 @@ Test results:
 99	        ping.return_value = Mock(is_alive=True)
 100	        assert ApiClient("https://example.test").ping("example.test", 2)
 101	        ping.assert_called_once_with(
+
+--------------------------------------------------
+>> Issue: [B101:assert_used] Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+   Severity: Low   Confidence: High
+   CWE: CWE-703 (https://cwe.mitre.org/data/definitions/703.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b101_assert_used.html
+   Location: tests/ru/hse/client/TestRegression.py:121:4
+120	def test_java_number(value, wire):
+121	    assert Response(0, value).to_result_string() == wire
+122	    assert Response.from_string(wire).body == value
+
+--------------------------------------------------
+>> Issue: [B101:assert_used] Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+   Severity: Low   Confidence: High
+   CWE: CWE-703 (https://cwe.mitre.org/data/definitions/703.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b101_assert_used.html
+   Location: tests/ru/hse/client/TestRegression.py:122:4
+121	    assert Response(0, value).to_result_string() == wire
+122	    assert Response.from_string(wire).body == value
 
 --------------------------------------------------
 >> Issue: [B404:blacklist] Consider possible security implications associated with the subprocess module.
@@ -2247,232 +2266,242 @@ Test results:
    Severity: Low   Confidence: High
    CWE: CWE-703 (https://cwe.mitre.org/data/definitions/703.html)
    More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b101_assert_used.html
-   Location: tests/ru/hse/client/TestServerlessClientIntegrationData.py:349:8
-348	        # assert
-349	        assert (
-350	            start_balance == balance_after_deposit
-351	        ), "After unsucceed not logged deposit balance was changed"
-352	
+   Location: tests/ru/hse/client/TestServerlessClientIntegrationData.py:342:8
+341	            Client.deposit(a, delta_correct_deposit)
+342	        assert error.value.response.code == exception_code
+343	        self.data_source.deposit.assert_called_once_with(
+
+--------------------------------------------------
+>> Issue: [B101:assert_used] Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+   Severity: Low   Confidence: High
+   CWE: CWE-703 (https://cwe.mitre.org/data/definitions/703.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b101_assert_used.html
+   Location: tests/ru/hse/client/TestServerlessClientIntegrationData.py:353:8
+352	        # assert
+353	        assert (
+354	            start_balance == balance_after_deposit
+355	        ), "After unsucceed not logged deposit balance was changed"
+356	
 
 --------------------------------------------------
 >> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'somePassword'
    Severity: Low   Confidence: Medium
    CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
    More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
-   Location: tests/ru/hse/client/TestServerlessClientIntegrationData.py:356:27
-355	        correct_login = "someLogin"
-356	        correct_password = "somePassword"
-357	        session_id = 1
+   Location: tests/ru/hse/client/TestServerlessClientIntegrationData.py:360:27
+359	        correct_login = "someLogin"
+360	        correct_password = "somePassword"
+361	        session_id = 1
 
 --------------------------------------------------
 >> Issue: [B101:assert_used] Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
    Severity: Low   Confidence: High
    CWE: CWE-703 (https://cwe.mitre.org/data/definitions/703.html)
    More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b101_assert_used.html
-   Location: tests/ru/hse/client/TestServerlessClientIntegrationData.py:379:8
-378	        # assert
-379	        assert (
-380	            exception.response is not None
-381	        ), "Response is null for no-money call of withdraw"
-382	        assert (
+   Location: tests/ru/hse/client/TestServerlessClientIntegrationData.py:383:8
+382	        # assert
+383	        assert (
+384	            exception.response is not None
+385	        ), "Response is null for no-money call of withdraw"
+386	        assert (
 
 --------------------------------------------------
 >> Issue: [B101:assert_used] Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
    Severity: Low   Confidence: High
    CWE: CWE-703 (https://cwe.mitre.org/data/definitions/703.html)
    More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b101_assert_used.html
-   Location: tests/ru/hse/client/TestServerlessClientIntegrationData.py:382:8
-381	        ), "Response is null for no-money call of withdraw"
-382	        assert (
-383	            exception.response.code == OperationResponse.NO_MONEY
-384	        ), "Return code is not NO MONEY for no-money call of withdraw"
-385	        assert (
+   Location: tests/ru/hse/client/TestServerlessClientIntegrationData.py:386:8
+385	        ), "Response is null for no-money call of withdraw"
+386	        assert (
+387	            exception.response.code == OperationResponse.NO_MONEY
+388	        ), "Return code is not NO MONEY for no-money call of withdraw"
+389	        assert (
 
 --------------------------------------------------
 >> Issue: [B101:assert_used] Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
    Severity: Low   Confidence: High
    CWE: CWE-703 (https://cwe.mitre.org/data/definitions/703.html)
    More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b101_assert_used.html
-   Location: tests/ru/hse/client/TestServerlessClientIntegrationData.py:385:8
-384	        ), "Return code is not NO MONEY for no-money call of withdraw"
-385	        assert (
-386	            exception.response.body == initial_balance
-387	        ), "Response body does not contain initial balance for no-money call of withdraw"
-388	
+   Location: tests/ru/hse/client/TestServerlessClientIntegrationData.py:389:8
+388	        ), "Return code is not NO MONEY for no-money call of withdraw"
+389	        assert (
+390	            exception.response.body == initial_balance
+391	        ), "Response body does not contain initial balance for no-money call of withdraw"
+392	
 
 --------------------------------------------------
 >> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'somePassword'
    Severity: Low   Confidence: Medium
    CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
    More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
-   Location: tests/ru/hse/client/TestServerlessClientIntegrationData.py:392:27
-391	        correct_login = "someLogin"
-392	        correct_password = "somePassword"
-393	        session_id = 1
+   Location: tests/ru/hse/client/TestServerlessClientIntegrationData.py:396:27
+395	        correct_login = "someLogin"
+396	        correct_password = "somePassword"
+397	        session_id = 1
 
 --------------------------------------------------
 >> Issue: [B101:assert_used] Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
    Severity: Low   Confidence: High
    CWE: CWE-703 (https://cwe.mitre.org/data/definitions/703.html)
    More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b101_assert_used.html
-   Location: tests/ru/hse/client/TestServerlessClientIntegrationData.py:417:8
-416	        # assert
-417	        assert (
-418	            actual_balance == deposit_amount - withdraw_amount
-419	        ), "Incorrect balance after successful withdraw"
-420	
+   Location: tests/ru/hse/client/TestServerlessClientIntegrationData.py:421:8
+420	        # assert
+421	        assert (
+422	            actual_balance == deposit_amount - withdraw_amount
+423	        ), "Incorrect balance after successful withdraw"
+424	
 
 --------------------------------------------------
 >> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'somePassword'
    Severity: Low   Confidence: Medium
    CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
    More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
-   Location: tests/ru/hse/client/TestServerlessClientIntegrationData.py:424:27
-423	        correct_login = "someLogin"
-424	        correct_password = "somePassword"
-425	        session_id = 1
+   Location: tests/ru/hse/client/TestServerlessClientIntegrationData.py:428:27
+427	        correct_login = "someLogin"
+428	        correct_password = "somePassword"
+429	        session_id = 1
 
 --------------------------------------------------
 >> Issue: [B101:assert_used] Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
    Severity: Low   Confidence: High
    CWE: CWE-703 (https://cwe.mitre.org/data/definitions/703.html)
    More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b101_assert_used.html
-   Location: tests/ru/hse/client/TestServerlessClientIntegrationData.py:453:8
-452	        # assert (сохранён оригинальный assert-текст)
-453	        assert ret_balance == (
-454	            delta_deposit - delta_withdraw
-455	        ), "getBalance after correct withdraw not equal to expected one"
-456	
+   Location: tests/ru/hse/client/TestServerlessClientIntegrationData.py:457:8
+456	        # assert (сохранён оригинальный assert-текст)
+457	        assert ret_balance == (
+458	            delta_deposit - delta_withdraw
+459	        ), "getBalance after correct withdraw not equal to expected one"
+460	
 
 --------------------------------------------------
 >> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'somePassword'
    Severity: Low   Confidence: Medium
    CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
    More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
-   Location: tests/ru/hse/client/TestServerlessClientIntegrationData.py:460:27
-459	        correct_login = "someLogin"
-460	        correct_password = "somePassword"
-461	        session_id = 1
+   Location: tests/ru/hse/client/TestServerlessClientIntegrationData.py:464:27
+463	        correct_login = "someLogin"
+464	        correct_password = "somePassword"
+465	        session_id = 1
 
 --------------------------------------------------
 >> Issue: [B101:assert_used] Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
    Severity: Low   Confidence: High
    CWE: CWE-703 (https://cwe.mitre.org/data/definitions/703.html)
    More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b101_assert_used.html
-   Location: tests/ru/hse/client/TestServerlessClientIntegrationData.py:488:8
-487	        # assert
-488	        assert (
-489	            exc.response is not None
-490	        ), 'Exception responce is null after exception("+OperationResponse.codeToErrorMessage(OperationResponse.NOT_LOGGED)+") for withdraw'
-491	        assert (
+   Location: tests/ru/hse/client/TestServerlessClientIntegrationData.py:492:8
+491	        # assert
+492	        assert (
+493	            exc.response is not None
+494	        ), 'Exception responce is null after exception("+OperationResponse.codeToErrorMessage(OperationResponse.NOT_LOGGED)+") for withdraw'
+495	        assert (
 
 --------------------------------------------------
 >> Issue: [B101:assert_used] Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
    Severity: Low   Confidence: High
    CWE: CWE-703 (https://cwe.mitre.org/data/definitions/703.html)
    More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b101_assert_used.html
-   Location: tests/ru/hse/client/TestServerlessClientIntegrationData.py:491:8
-490	        ), 'Exception responce is null after exception("+OperationResponse.codeToErrorMessage(OperationResponse.NOT_LOGGED)+") for withdraw'
-491	        assert (
-492	            exc.response.code == OperationResponse.NOT_LOGGED
-493	        ), 'Exception code is not relevant to server answer after exception("+OperationResponse.codeToErrorMessage(OperationResponse.NOT_LOGGED)+") for withdraw'
-494	
+   Location: tests/ru/hse/client/TestServerlessClientIntegrationData.py:495:8
+494	        ), 'Exception responce is null after exception("+OperationResponse.codeToErrorMessage(OperationResponse.NOT_LOGGED)+") for withdraw'
+495	        assert (
+496	            exc.response.code == OperationResponse.NOT_LOGGED
+497	        ), 'Exception code is not relevant to server answer after exception("+OperationResponse.codeToErrorMessage(OperationResponse.NOT_LOGGED)+") for withdraw'
+498	
 
 --------------------------------------------------
 >> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'somePassword'
    Severity: Low   Confidence: Medium
    CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
    More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
-   Location: tests/ru/hse/client/TestServerlessClientIntegrationData.py:498:27
-497	        correct_login = "someLogin"
-498	        correct_password = "somePassword"
-499	        session_id = 1
+   Location: tests/ru/hse/client/TestServerlessClientIntegrationData.py:502:27
+501	        correct_login = "someLogin"
+502	        correct_password = "somePassword"
+503	        session_id = 1
 
 --------------------------------------------------
 >> Issue: [B101:assert_used] Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
    Severity: Low   Confidence: High
    CWE: CWE-703 (https://cwe.mitre.org/data/definitions/703.html)
    More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b101_assert_used.html
-   Location: tests/ru/hse/client/TestServerlessClientIntegrationData.py:532:8
-531	        # assert
-532	        assert (
-533	            balance_after == start_balance
-534	        ), "After not logged withdraw balance was changed"
-535	
+   Location: tests/ru/hse/client/TestServerlessClientIntegrationData.py:536:8
+535	        # assert
+536	        assert (
+537	            balance_after == start_balance
+538	        ), "After not logged withdraw balance was changed"
+539	
 
 --------------------------------------------------
 >> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'somePassword'
    Severity: Low   Confidence: Medium
    CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
    More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
-   Location: tests/ru/hse/client/TestServerlessClientIntegrationData.py:547:27
-546	        correct_login = "someLogin"
-547	        correct_password = "somePassword"
-548	        session_id = 1
+   Location: tests/ru/hse/client/TestServerlessClientIntegrationData.py:551:27
+550	        correct_login = "someLogin"
+551	        correct_password = "somePassword"
+552	        session_id = 1
 
 --------------------------------------------------
 >> Issue: [B101:assert_used] Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
    Severity: Low   Confidence: High
    CWE: CWE-703 (https://cwe.mitre.org/data/definitions/703.html)
    More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b101_assert_used.html
-   Location: tests/ru/hse/client/TestServerlessClientIntegrationData.py:569:8
-568	        # assert
-569	        assert (
-570	            exc.response is not None
-571	        ), f"Exception response is null for withdraw after server code({OperationResponse.code_to_error_message(exception_code)})"
-572	        assert (
+   Location: tests/ru/hse/client/TestServerlessClientIntegrationData.py:573:8
+572	        # assert
+573	        assert (
+574	            exc.response is not None
+575	        ), f"Exception response is null for withdraw after server code({OperationResponse.code_to_error_message(exception_code)})"
+576	        assert (
 
 --------------------------------------------------
 >> Issue: [B101:assert_used] Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
    Severity: Low   Confidence: High
    CWE: CWE-703 (https://cwe.mitre.org/data/definitions/703.html)
    More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b101_assert_used.html
-   Location: tests/ru/hse/client/TestServerlessClientIntegrationData.py:572:8
-571	        ), f"Exception response is null for withdraw after server code({OperationResponse.code_to_error_message(exception_code)})"
-572	        assert (
-573	            exc.response.code == exception_code
-574	        ), f"Exception code is not relevant to server answer for withdraw after server code({OperationResponse.code_to_error_message(exception_code)})"
-575	
+   Location: tests/ru/hse/client/TestServerlessClientIntegrationData.py:576:8
+575	        ), f"Exception response is null for withdraw after server code({OperationResponse.code_to_error_message(exception_code)})"
+576	        assert (
+577	            exc.response.code == exception_code
+578	        ), f"Exception code is not relevant to server answer for withdraw after server code({OperationResponse.code_to_error_message(exception_code)})"
+579	
 
 --------------------------------------------------
 >> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'somePassword'
    Severity: Low   Confidence: Medium
    CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
    More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
-   Location: tests/ru/hse/client/TestServerlessClientIntegrationData.py:587:27
-586	        correct_login = "someLogin"
-587	        correct_password = "somePassword"
-588	        session_id = 1
+   Location: tests/ru/hse/client/TestServerlessClientIntegrationData.py:591:27
+590	        correct_login = "someLogin"
+591	        correct_password = "somePassword"
+592	        session_id = 1
 
 --------------------------------------------------
 >> Issue: [B101:assert_used] Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
    Severity: Low   Confidence: High
    CWE: CWE-703 (https://cwe.mitre.org/data/definitions/703.html)
    More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b101_assert_used.html
-   Location: tests/ru/hse/client/TestServerlessClientIntegrationData.py:619:8
-618	        # assert
-619	        assert (
-620	            balance_after_withdraw == start_balance
-621	        ), "After not logged withdraw the balance was changed"
+   Location: tests/ru/hse/client/TestServerlessClientIntegrationData.py:623:8
+622	        # assert
+623	        assert (
+624	            balance_after_withdraw == start_balance
+625	        ), "After not logged withdraw the balance was changed"
 
 --------------------------------------------------
 
 Code scanned:
-	Total lines of code: 1372
+	Total lines of code: 1392
 	Total lines skipped (#nosec): 0
 	Total potential issues skipped due to specifically being disabled (e.g., #nosec BXXX): 0
 
 Run metrics:
 	Total issues (by severity):
 		Undefined: 0
-		Low: 205
+		Low: 208
 		Medium: 0
 		High: 0
 	Total issues (by confidence):
 		Undefined: 0
 		Low: 0
 		Medium: 32
-		High: 173
+		High: 176
 Files skipped (0):
 
 exit 1
