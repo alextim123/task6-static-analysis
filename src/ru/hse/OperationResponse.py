@@ -4,8 +4,8 @@ import base64
 import struct
 from typing import ClassVar
 
-# Заголовки ObjectOutputStream для чисел из HomeTask04Java.jar.
-# После дескриптора класса идёт единственное поле value в big-endian.
+# У каждого типа числа в ответе Java свой заголовок.
+# Сразу за ним идёт само число, начиная со старшего байта.
 _LONG = bytes.fromhex(
     "aced00057372000e6a6176612e6c616e672e4c6f6e673b8be490cc8f23df0200"
     "014a000576616c7565787200106a6176612e6c616e672e4e756d62657286ac95"
@@ -24,7 +24,6 @@ _INTEGER = bytes.fromhex(
 
 
 class OperationResponse:
-    # Константы кодов
     SUCCEED = 0
     ALREADY_LOGGED = 1
     NOT_LOGGED = 2

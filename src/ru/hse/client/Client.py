@@ -12,7 +12,7 @@ class Client:
         else:
             self.account_manager = AccountManager(auth_source, data_source)
 
-    # Для тестов только, не использовать в производственном коде
+    # В тестах через менеджер проверяем список ошибок и активные сессии.
     def get_account_manager(self):
         return self.account_manager
 

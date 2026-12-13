@@ -103,7 +103,7 @@ def test_ping():
         )
 
 
-# Эталонные строки из ru.hse.OperationResponse.toResultString() в исходном JAR.
+# Обе строки получены через toResultString() из Java-сервера.
 @pytest.mark.parametrize(
     "value, wire",
     [

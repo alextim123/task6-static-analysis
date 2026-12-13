@@ -12,6 +12,7 @@ from ru.hse.client.Client import Client
 
 
 def _wait_ready(process, log):
+    # Порт открывается раньше, чем сервер начинает принимать запросы на /register.
     deadline = time.monotonic() + 15
     while time.monotonic() < deadline and process.poll() is None:
         if b"Server is running on" in log.read_bytes():

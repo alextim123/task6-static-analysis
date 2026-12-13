@@ -110,6 +110,7 @@ class AccountManager:
 
     def call_logout(self, account: Account) -> Response:
         session = account.get_active_session()
+        # Сервер нумерует сессии с нуля, поэтому здесь важно сравнить с None.
         if session is None:
             return Response(Response.NOT_LOGGED)
         response = self.server_auth_data.logout(account.get_login(), session)

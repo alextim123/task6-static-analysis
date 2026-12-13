@@ -1,4 +1,4 @@
-# Свойства читает unittest.mock, метод вызывает pytest через autouse.
+# Эти поля читает сам Mock, а setup_client перед каждым тестом вызывает pytest.
 from unittest.mock import Mock
 from TestServerClientSystem import TestServerClientSystem
 
